@@ -3,7 +3,7 @@ import type { Language, AssistantMessage, DebugResult, CodeSuggestion } from "..
 
 // NOTE: The application now supports multiple models.
 // Each model has its own service file.
-const GEMINI_API_KEY = 'AIzaSyAPPsEeoV_Lwh4tWSq1g6gLMQbzWKK_5MA';
+const GEMINI_API_KEY = 'AIzaSyDg83IIiU-d5pl-2m_o7PSd_OopPhaJd9w';
 
 
 // Initialize the GoogleGenAI client with the provided API key.
